@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/Beslija516/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://<your-app>.up.railway.app
+**Live:** https://web-lab13-holidays-production-5fa3fa08.up.railway.app
 
 Choose a country and a year and the app lists the public holidays, marks the ones that fall on a weekend and
 counts the days to the next one. The PHP backend (`/api/holidays.php?country=BA&year=2027`) gets the data from the
