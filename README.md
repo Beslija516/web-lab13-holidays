@@ -24,4 +24,6 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-<paste the link of the red run here>
+https://github.com/Beslija516/web-lab13-holidays/actions/runs/52770068819
+
+Commit `f27acc7` broke a test on purpose. Railway skipped it and the live app stayed on `973f23b`.

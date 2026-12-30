@@ -20,7 +20,7 @@ class HolidaysTest extends TestCase
             'country'  => 'Bosnia and Herzegovina',
             'year'     => 2027,
             'count'    => 2,
-            'next'     => ['name' => 'Independence Day', 'date' => '2027-03-01', 'daysLeft' => 11],
+            'next'     => ['name' => 'Independence Day', 'date' => '2027-03-01', 'daysLeft' => 10],
             'holidays' => [
                 ['date' => '2027-03-01', 'weekday' => 'Monday', 'name' => 'Independence Day',
                  'localName' => 'Dan nezavisnosti', 'weekend' => false, 'regional' => true],
